@@ -1,4 +1,7 @@
 
+class Shape{}
+
+class Circle extends Shape{}
 
 public class Main {
     public static void main(String[] args){
@@ -122,5 +125,19 @@ public class Main {
         System.out.println("concat='" + concat + "' sA(after +=)='" + sA + "'");
         System.out.println("sameRef(sA==sC): " + sameRef + " sameContent: " + sameContent);
         System.out.println("isEmpty (maybe): " + isEmpty);
+
+        // Задание 2
+        Shape shape = new Shape();
+        Circle circle = new Circle();
+        Shape shapeCircle = new Circle();
+
+        Shape nl = null;
+
+        System.out.println("shape is Shape: " + (shape instanceof Shape));
+        System.out.println("circle is Shape: " + (circle instanceof Shape)); // true - насследование
+        System.out.println("shapeCircle is Shape: " + (shapeCircle instanceof Circle)); // true - фактически Circle
+        System.out.println("nl is Shape: " + (nl instanceof Shape)); // false
+        System.out.println("nl is Object: " + (nl instanceof Object)); // false
+
     }
 }
